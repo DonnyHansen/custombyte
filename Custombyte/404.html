@@ -1,0 +1,383 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<title>404</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style>
+        body,
+        html {
+            background-color: #014a97;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            color: white;
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        body::before {
+            background: radial-gradient(ellipse 100% 160% at 65% 28%, rgba(0, 0, 0, 0), #000, #000);
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            opacity: .75;
+        }
+
+
+        .main {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            position: relative;
+            z-index: 2;
+            justify-content: center;
+        }
+
+        #errorCode {
+            width: 180px;
+            max-width: 60%;
+            display: inline-block;
+            align-self: center;
+            fill: white;
+            position: relative;
+            margin-top: -3em;
+        }
+
+        .text {
+            width: 400px;
+            max-width: 80%;
+            display: inline-block;
+            align-self: center;
+            text-align: left;
+            width: auto;
+            margin-left: 2em;
+
+        }
+
+        h3 {
+            font-weight: normal;
+            margin: 0;
+            padding: .4em 0;
+            margin: .4em 0;
+            opacity: .9;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        h3:last-child {
+            border-bottom: none;
+        }
+
+        @keyframes floorGlow {
+            0% {
+                opacity: 0;
+            }
+
+            10% {
+                opacity: .3;
+            }
+
+            15% {
+                opacity: .3;
+            }
+
+            90% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        @keyframes glow {
+
+            0% {
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            15% {
+                opacity: 1;
+            }
+
+            90% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        @keyframes buoyBase {
+            0% {
+                fill: #245FAF
+            }
+
+            10% {
+                fill: #52E4FF
+            }
+
+            15% {
+                fill: #52E4FF
+            }
+
+            90% {
+                fill: #245FAF
+            }
+
+            100% {
+                fill: #245FAF
+            }
+        }
+
+        @keyframes glassTop {
+            0% {
+                opacity: .25;
+            }
+
+            10% {
+                opacity: .45;
+            }
+
+            15% {
+                opacity: .45;
+            }
+
+            90% {
+                opacity: .25;
+            }
+
+            100% {
+                opacity: .25;
+            }
+        }
+
+        @keyframes glassLeft {
+            0% {
+                opacity: .23;
+                fill: #E37B62;
+            }
+
+            10% {
+                opacity: .52;
+                fill: #ffffff;
+            }
+
+            15% {
+                opacity: .52;
+                fill: #ffffff;
+            }
+
+            90% {
+                opacity: .23;
+                fill: #E37B62;
+            }
+
+            100% {
+                opacity: .23;
+                fill: #E37B62;
+            }
+        }
+
+        @keyframes glassRight {
+            0% {
+                opacity: .45;
+                fill: #4A4FC8;
+            }
+
+            10% {
+                opacity: .75;
+                fill: #ffffff;
+            }
+
+            15% {
+                opacity: .75;
+                fill: #ffffff;
+            }
+
+            90% {
+                opacity: .45;
+                fill: #4A4FC8;
+            }
+
+            100% {
+                opacity: .45;
+                fill: #4A4FC8;
+            }
+        }
+
+        @keyframes lightLeft {
+            0% {
+                fill: #963B3B
+            }
+
+            10% {
+                fill: #FFFFFF
+            }
+
+            15% {
+                fill: #FFFFFF
+            }
+
+            90% {
+                fill: #963B3B
+            }
+
+            100% {
+                fill: #963B3B
+            }
+        }
+
+        @keyframes lightRight {
+            0% {
+                fill: #840808
+            }
+
+            10% {
+                fill: #FFCBCB
+            }
+
+            15% {
+                fill: #FFCBCB
+            }
+
+            90% {
+                fill: #840808
+            }
+
+            100% {
+                fill: #840808
+            }
+        }
+
+        @keyframes lightTop {
+            0% {
+                fill: #C36969
+            }
+
+            10% {
+                fill: #FFE5E5
+            }
+
+            15% {
+                fill: #FFE5E5
+            }
+
+            90% {
+                fill: #C36969
+            }
+
+            100% {
+                fill: #C36969
+            }
+        }
+
+        #floorGlow,
+        #underGlow {
+            animation: floorGlow 1.5s infinite ease-out;
+        }
+
+        #glow {
+            animation: glow 1.5s infinite ease-out;
+        }
+
+        #buoyBase {
+            animation: buoyBase 1.5s infinite ease-out;
+        }
+
+        #glassTop {
+            animation: glassTop 1.5s infinite ease-out;
+        }
+
+        #glassLeft {
+            animation: glassLeft 1.5s infinite ease-out;
+        }
+
+        #glassRight {
+            animation: glassRight 1.5s infinite ease-out;
+        }
+
+        #lightLeft {
+            animation: lightLeft 1.5s infinite ease-out;
+        }
+
+        #lightRight {
+            animation: lightRight 1.5s infinite ease-out;
+        }
+
+        #lightTop {
+            animation: lightTop 1.5s infinite ease-out;
+        }
+
+
+        @media screen AND (max-width: 560px) {
+            .main {
+                flex-direction: column;
+            }
+
+            .text {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="main">
+<svg height="256" id="errorCode" viewbox="0 0 167 256" width="167" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<radialgradient cx="0.5" cy="0.5" gradienttransform="translate(-0.017 0.201) scale(1.034 0.598)" gradientunits="objectBoundingBox" id="radial-gradient" r="0.484">
+<stop offset="0" stop-color="#ff2307"></stop>
+<stop offset="1" stop-color="#f55" stop-opacity="0.031"></stop>
+<stop offset="1" stop-color="#fff" stop-opacity="0"></stop>
+</radialgradient>
+<radialgradient cx="0.5" cy="0.5" gradienttransform="translate(-0.017 0.201) scale(1.034 0.598)" gradientunits="objectBoundingBox" id="radial-gradient-2" r="0.484">
+<stop offset="0" stop-color="#fc1717"></stop>
+<stop offset="1" stop-color="#fff" stop-opacity="0"></stop>
+</radialgradient>
+<radialgradient cx="0.5" cy="0.5" gradienttransform="translate(-0.017 0.201) scale(1.034 0.598)" gradientunits="objectBoundingBox" id="radial-gradient-3" r="0.484">
+<stop offset="0" stop-color="#ff0031"></stop>
+<stop offset="1" stop-color="red" stop-opacity="0"></stop>
+</radialgradient>
+</defs>
+<g data-name="Group 905" id="Group_905" transform="translate(37.309 58.724)">
+<ellipse cx="83.5" cy="93" fill="url(#radial-gradient)" id="floorGlow" opacity="0.274" rx="83.5" ry="93" transform="translate(-37.309 11.276)"></ellipse>
+<path d="M-23478.5,917.739l46.02,26.683,45.8-26.683-45.8-26.271Z" data-name="Path 736" fill="#000001" id="Path_736" transform="translate(23478.691 -812.724)"></path>
+<path d="M-23478.5,917.739l46.02,26.683V917.739l-46.045-26.016Z" data-name="Path 733" fill="#170f71" id="Path_733" transform="translate(23478.691 -839.724)"></path>
+<path d="M-23432.691,918.014l.215,26.408,45.8-26.683v-26Z" data-name="Path 734" fill="#02063c" id="Path_734" transform="translate(23478.691 -839.724)"></path>
+<path d="M-23478.5,917.739l46.02,26.683,45.8-26.683-45.8-26.271Z" fill="#52e4ff" id="buoyBase" transform="translate(23478.691 -865.724)"></path>
+<path d="M-23432.691,918.014l.215,26.408,45.8-26.683v-26Z" data-name="Path 739" fill="#4a9ac8" id="Path_739" opacity="0.45" transform="translate(23432.691 -891.724)"></path>
+<path d="M-23478.5,917.739l46.02,26.683V917.739l-46.045-26.016Z" data-name="Path 741" fill="#62c4e3" id="Path_741" opacity="0.23" transform="translate(23524.691 -891.724)"></path>
+<ellipse cx="29.5" cy="30.5" fill="url(#radial-gradient-2)" id="underGlow" rx="29.5" ry="30.5" transform="translate(16.691 25.276)"></ellipse>
+<ellipse cx="48.5" cy="93" fill="url(#radial-gradient-3)" id="glow" rx="48.5" ry="93" transform="translate(-2.309 -58.724)"></ellipse>
+<path d="M-23478.5,895.939l7.832,4.542.023-31.013-7.8-4.472Z" fill="#fff" id="lightLeft" transform="translate(23516.789 -843.753)"></path>
+<path d="M-23470.7,869.488l.035,30.993,7.8-4.542V865.016Z" fill="#ffcbcb" id="lightRight" transform="translate(23516.789 -843.753)"></path>
+<path d="M-23478.5,895.939l7.832,4.542,7.8-4.542-7.8-4.472Z" fill="#ffe5e5" id="lightTop" transform="translate(23516.789 -874.753)"></path>
+<path d="M-23432.691,918.014l.215,26.408,45.8-26.683v-26Z" fill="#fff" id="glassRight" opacity="0.75" transform="translate(23478.691 -865.724)"></path>
+<path d="M-23478.5,917.739l46.02,26.683V917.739l-46.045-26.016Z" fill="#fff" id="glassLeft" opacity="0.522" transform="translate(23478.691 -865.724)"></path>
+<path d="M-23478.5,917.739l46.02,26.683,45.8-26.683-45.8-26.271Z" fill="#fff" id="glassTop" opacity="0.45" transform="translate(23478.691 -891.724)"></path>
+</g>
+</svg>
+<!-- <h1>404</h1> -->
+<div class="text">
+<h3>Page or file not found</h3>
+<h3>Seite oder Datei nicht gefunden</h3>
+<h3>PÃ¡gina o archivo no encontrado</h3>
+<h3>Page ou fichier introuvable</h3>
+<h3>Pagina non trovata</h3>
+<h3>Sidan hittades inte</h3>
+<h3>Pagina niet gevonden</h3>
+</div>
+</div>
+</body>
+</html>

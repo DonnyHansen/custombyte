@@ -1,0 +1,21 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 20 Jan 2026 12:22:01 at https://www.custombyte.info/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qgr3%e3C2%Ps2u1%s%u%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.1) Gecko/20020826" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.custombyte.info/ -O1 "C:\My Web Sites\Custombyte" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+12:22:02	Warning: 	Moved Permanently for https://www.custombyte.info/robots.txt
+12:22:02	Warning: 	File has moved from https://www.custombyte.info/robots.txt to https://www.custombyte.info/
+12:22:05	Warning: 	Moved Permanently for https://www.custombyte.info/feed/
+12:22:05	Warning: 	File has moved from https://www.custombyte.info/feed/ to https://www.custombyte.info/
+12:22:36	Warning: 	Moved Permanently for https://www.custombyte.info/comments/feed/
+12:22:36	Warning: 	File has moved from https://www.custombyte.info/comments/feed/ to https://www.custombyte.info/
+12:23:37	Error: 	"Forbidden" (403) at link https://www.custombyte.info/wp-json/ (from https://www.custombyte.info/)
+12:23:44	Error: 	"Forbidden" (403) at link https://www.custombyte.info/wp-json/wp/v2/pages/205 (from https://www.custombyte.info/)
+12:23:50	Error: 	"Not Found" (404) at link https://www.custombyte.info/xmlrpc.php?rsd (from https://www.custombyte.info/)
+12:23:50	Error: 	"Forbidden" (403) at link https://www.custombyte.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.custombyte.info%2F (from https://www.custombyte.info/)
+12:24:09	Error: 	"Forbidden" (403) at link https://www.custombyte.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.custombyte.info%2F&format=xml (from https://www.custombyte.info/)
+12:29:53	Error: 	"Not Found" (404) at link https://www.custombyte.info/Trident/ (from https://www.custombyte.info/)
+12:29:53	Error: 	"Forbidden" (403) at link https://www.custombyte.info/wp-json/wp/v2/pages/206 (from https://www.custombyte.info/about-us/)

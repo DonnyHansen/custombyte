@@ -1,0 +1,1 @@
+Fixed: removed srcset/sizes; renamed pages; added redirect stubs. Deploy folder contents as site root.
